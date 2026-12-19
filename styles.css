@@ -15,16 +15,31 @@ body {
     color: #1f2937;
 }
 
-.auth-container {
+.auth-container,
+.container {
     width: 100%;
     max-width: 460px;
 }
 
-.auth-card {
+.auth-card,
+.container {
     background-color: #ffffff;
     border-radius: 12px;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
     padding: 2rem;
+}
+
+.auth-container {
+    background: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+.container h2 {
+    font-size: 1.5rem;
+    color: #111827;
+    text-align: center;
+    margin-bottom: 1.25rem;
 }
 
 .auth-header {
@@ -53,7 +68,8 @@ body {
     margin-bottom: 1rem;
 }
 
-.form-group label {
+.form-group label,
+form label {
     display: block;
     font-size: 0.875rem;
     font-weight: 600;
@@ -61,22 +77,30 @@ body {
     margin-bottom: 0.35rem;
 }
 
-.form-group input {
+.form-group input,
+form input {
     width: 100%;
     padding: 0.65rem 0.85rem;
     border: 1px solid #d1d5db;
     border-radius: 8px;
     font-size: 0.95rem;
+    margin-bottom: 0.85rem;
     transition: border-color 0.2s, box-shadow 0.2s;
 }
 
-.form-group input:focus {
+.form-group input {
+    margin-bottom: 0;
+}
+
+.form-group input:focus,
+form input:focus {
     outline: none;
     border-color: #2563eb;
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
-.btn-primary {
+.btn-primary,
+form button[type="submit"] {
     width: 100%;
     padding: 0.75rem 1rem;
     background-color: #2563eb;
@@ -90,13 +114,34 @@ body {
     margin-top: 0.5rem;
 }
 
-.btn-primary:hover {
+.btn-primary:hover,
+form button[type="submit"]:hover {
     background-color: #1d4ed8;
 }
 
-.btn-primary:disabled {
+.btn-primary:disabled,
+form button[type="submit"]:disabled {
     background-color: #93c5fd;
     cursor: not-allowed;
+}
+
+#mensaje {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    text-align: center;
+    color: #065f46;
+}
+
+.container p a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    margin-top: 0.75rem;
+}
+
+.container p a:hover {
+    text-decoration: underline;
 }
 
 .alert {
